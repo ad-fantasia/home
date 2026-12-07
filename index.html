@@ -22,10 +22,15 @@
       --card: #1b1b19; --body-text: #cfcec7;
     }
     :root.light {
-      --bg: #e8e7deda; --ink: #1c1c1a; --muted: #6b6b63;
-      --accent: #174b9f; --accent-light: #3e8ee9; --line: #7c7a75;
-      --card: #ffffff; --body-text: #454546;
-    }
+    --bg: #e8e7deda;
+    --ink: #1c1c1a;
+    --muted: #6b6b63;
+    --accent: #123b78;
+    --accent-light: #174b9f;
+    --line: #7c7a75;
+    --card: #ffffff;
+    --body-text: #454546;
+}
     html { scroll-behavior: smooth; }
     body { font-family: 'Outfit', sans-serif; background: var(--bg); color: var(--ink); font-size: 16px; line-height: 1.75; font-weight: 300; transition: background 0.3s ease, color 0.3s ease; }
 
@@ -79,6 +84,10 @@
     .icon-btn svg { width: 18px; height: 18px; fill: none; stroke: var(--ink); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
     .icon-btn.icon-linkedin svg { fill: var(--ink); stroke: none; }
     .icon-btn.icon-inspire svg {fill: var(--ink);stroke: none;}
+    .icon-btn.icon-google-scholar svg {
+    fill: var(--ink);
+    stroke: none;
+}
     .interests { margin-top: 3.5rem; opacity: 0; animation: fadeUp 0.7s ease 0.8s forwards; }
     .interests h2 { font-family: 'EB Garamond', serif; font-size: 1.5rem; font-weight: 400; margin-bottom: 1.2rem; }
     .interests-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); }
@@ -149,20 +158,53 @@
       <p>I love consuming cinéma (you can connect with me on <a href="https://letterboxd.com/Alapan_Das/" target="_blank">Letterboxd</a>), reading books (<a href="https://www.goodreads.com/user/show/99134636-alapan-das" target="_blank">Goodreads</a>), clicking pictures, and playing <a href="https://www.geoguessr.com/me/profile" target="_blank">GeoGuessr</a>.</p>
 
       <div class="links-row">
-        <a class="icon-btn icon-email" href="mailto:alapan.das@phys.ens.psl.eu" aria-label="Email" title="Email">
-          <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m2 7 10 7 10-7"/></svg>
-        </a>
-        <a class="icon-btn icon-linkedin" href="https://www.linkedin.com/in/alapan-das-244267213/" target="_blank" aria-label="LinkedIn" title="LinkedIn">
-          <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-        </a>
-        <a class="icon-btn icon-inspire" href="https://inspirehep.net/authors/3191070?ui-citation-summary=true" target="_blank" aria-label="INSPIRE-HEP" title="INSPIRE-HEP">
+        <a class="icon-btn icon-email"
+        href="mailto:alapan.das@phys.ens.psl.eu"
+        aria-label="Email"
+        title="Email">
+         <svg viewBox="0 0 24 24" aria-hidden="true">
+             <rect x="2.5" y="4.5" width="19" height="15"
+                   rx="2.5"
+                   fill="none"
+                   stroke="currentColor"
+                   stroke-width="1.8"/>
+             <path d="m3.5 6 8.5 7 8.5-7"
+                   fill="none"
+                   stroke="currentColor"
+                   stroke-width="1.8"
+                   stroke-linecap="round"
+                   stroke-linejoin="round"/>
+         </svg>
+     </a>
+
+        <a class="icon-btn icon-linkedin"
+        href="https://www.linkedin.com/in/alapan-das-244267213/"
+        target="_blank"
+        aria-label="LinkedIn"
+        title="LinkedIn">
+         <svg viewBox="0 0 24 24" aria-hidden="true">
+             <path fill="currentColor"
+                   d="M20.45 2H3.55C2.69 2 2 2.69 2 3.55v16.9c0 .86.69 1.55 1.55 1.55h16.9c.86 0 1.55-.69 1.55-1.55V3.55C22 2.69 21.31 2 20.45 2zM8 19H5V9h3v10zM6.5 7.7a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5zM19 19h-3v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V19h-3V9h2.88v1.37h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.6V19z"/>
+         </svg>
+     </a>
+        <!-- <a class="icon-btn icon-inspire" href="https://inspirehep.net/authors/3191070?ui-citation-summary=true" target="_blank" aria-label="INSPIRE-HEP" title="INSPIRE-HEP">
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <text x="12" y="20" text-anchor="middle"
                   font-family="Arial, sans-serif"
                   font-size="24"
                   font-weight="bold">iN</text>
           </svg>
-        </a>
+        </a> -->
+        <a class="icon-btn icon-google-scholar"
+   href="https://scholar.google.com/citations?user=OlM9cWkAAAAJ&hl=en"
+   target="_blank"
+   aria-label="Google Scholar"
+   title="Google Scholar">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="currentColor"
+              d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-7 9.18V17c0 2.21 3.13 4 7 4s7-1.79 7-4v-4.82l-7 3.82-7-3.82z"/>
+    </svg>
+</a>
       </div>
     </div>
 
